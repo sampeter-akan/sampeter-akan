@@ -14,6 +14,30 @@ I bring operational leadership and hands-on engineering to **Solution Architectu
 
 ## 💼 Featured Projects
 
+## 🔐 TraceLedger — Audit Event Reviewer
+
+<p align="center">
+  <a href="https://heave-root-61630424.figma.site/">
+    <img src="./assets/traceledger-app-cover.png"
+         alt="TraceLedger four-screen mobile audit-event review prototype"
+         width="100%">
+  </a>
+</p>
+
+**A clickable mobile prototype for internal auditors in fintech and payment companies.**
+
+TraceLedger demonstrates how an auditor can follow an unusual payment event from its source through event collection and tamper-evident storage to a verification result.
+
+- **Audit context:** actor, action, resource, timestamp, outcome, event ID, and risk
+- **Collection trail:** received, validated, queued, and stored
+- **Evidence review:** linked record hashes and a simulated integrity result
+
+**Prototype scope:** Uses fictional sample data. It has no production event-ingestion service; integrity verification is simulated.
+
+[▶ Open the clickable prototype](https://heave-root-61630424.figma.site/)
+
+---
+
 ### 📊 [Annual Evaluation Performance App](https://annual-evaluation-performance-app.vercel.app/)
 **Enterprise Staff Appraisal & Policy Weighting Decision Simulator** | [Live App](https://annual-evaluation-performance-app.vercel.app/) · [Source Code](https://github.com/sampeter-akan/annual-evaluation-performance-app)
 
