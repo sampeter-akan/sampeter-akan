@@ -1,12 +1,12 @@
 # Samuel Peter
 
-**DevOps & Cloud Engineer | Solution Architecture & Operational Leadership**
+**Critical Energy Operations Leader | ITSM & Service Reliability | DevOps & Cloud**
 
-Principal Manager at the **Transmission Company of Nigeria**, with **20+ years of transmission operations experience** spanning cross-functional leadership, incident coordination, and government and stakeholder engagement.
+Principal Manager at the Transmission Company of Nigeria, with 20+ years leading 24/7 transmission operations across critical national infrastructure. My experience spans cross-functional leadership, incident coordination, escalation, stakeholder engagement and maintaining reliability under pressure.
 
-I translate practical operational and enterprise needs into deployed software, combining cloud engineering, workflow automation and reliability-led solution design. My work spans energy intelligence, distributed applications and delivery planning, supported by source code, architecture documentation and testing evidence.
+I connect this operational experience with ITSM practices, service governance and continual improvement. My deployed cloud, automation and energy projects show how I translate operational requirements into practical digital services, with attention to availability, traceability, security and user experience.
 
-I bring operational leadership and hands-on engineering to **Solution Architecture Lead, DevOps, Cloud and Reliability roles**.
+I bring this combination of energy-sector domain experience and hands-on technology delivery to ITSM and Operations leadership, service reliability, DevOps, Cloud and Solution Architecture roles.
 
 📂 **[Explore my portfolio, live applications and architecture evidence](https://samuelpeter.dev)**
 
