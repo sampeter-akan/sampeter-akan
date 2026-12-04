@@ -2,7 +2,7 @@
 
 **Critical Energy Operations Leader | ITSM & Service Reliability | DevOps & Cloud**
 
-Principal Manager at the Transmission Company of Nigeria, with 20+ years leading 24/7 transmission operations across critical national infrastructure. My experience spans cross-functional leadership, incident coordination, escalation, stakeholder engagement and maintaining reliability under pressure.
+Principal Manager at the Transmission Company of Nigeria, with 20+ years leading 24/7 transmission operations across critical national infrastructure. Principal Manager at the Transmission Company of Nigeria, with 20+ years leading 24/7 transmission operations across critical national infrastructure. My experience spans cross-functional team leadership, incident coordination and escalation, stakeholder engagement, and supplier, contract and service-level management.
 
 I connect this operational experience with ITSM practices, service governance and continual improvement. My deployed cloud, automation and energy projects show how I translate operational requirements into practical digital services, with attention to availability, traceability, security and user experience.
 
