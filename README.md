@@ -4,11 +4,11 @@
 
 Principal Manager at the Transmission Company of Nigeria, with 20+ years leading 24/7 transmission operations across critical national infrastructure. My experience spans cross-functional team leadership, incident coordination and escalation, stakeholder engagement, and supplier, contract and service-level management.
 
-I connect this operational experience with ITSM practices, service governance and continual improvement. My deployed cloud, automation and energy projects show how I translate operational requirements into practical digital services, with attention to availability, traceability, security and user experience.
+I connect this operational experience with ITIL 4 practices, service governance and continual improvement. My deployed cloud, automation and energy projects show how I translate operational requirements into practical digital services, with attention to availability, traceability, security and user experience.
 
 I bring this combination of energy-sector domain experience and hands-on technology delivery to ITSM and Operations leadership, service reliability, DevOps, Cloud and Solution Architecture roles.
 
-📂 **[Explore my portfolio, live applications and architecture evidence](https://samuelpeter.dev)**
+📂 **[Explore my portfolio, live applications and architecture evidence](https://samuelpeter.dev/)**
 
 ---
 
