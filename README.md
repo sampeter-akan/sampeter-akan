@@ -395,7 +395,7 @@ An **AWS-deployed ML prototype** ranking grid assets by outage risk to support m
 
 - **MSc DevOps & Cloud Computing** – IU International University of Applied Sciences, Germany (Ongoing)  
   Current GPA: **80.5%**  
-  DevOps · **96%**; Research Methods · **90%**; Cloud Project · **84%**; Project: Design Thinking · **95%**
+  DevOps · **96%**; Research Methods · **90%**; Cloud Project · **84%**; Project: Design Thinking · **95%**; IT Service Management · **78.8%** 
 
 - **BSc (Hons) Computing & IT** – University of Derby, UK (2020)  
   **First Class Honours**
