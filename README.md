@@ -400,8 +400,7 @@ An **AWS-deployed ML prototype** ranking grid assets by outage risk to support m
 - **BSc (Hons) Computing & IT** – University of Derby, UK (2020)  
   **First Class Honours**
 
-- **BTEC Level 5 HND Diploma in Computing and Systems Development (QCF)** – Pearson RDI, UK (2014)  
-  United Kingdom
+- **BTEC Level 5 HND Diploma in Computing and Systems Development (QCF)** – Pearson RDI, UK (2014)
 
 ---
 
